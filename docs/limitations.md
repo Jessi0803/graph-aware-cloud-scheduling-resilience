@@ -1,0 +1,1 @@
+Limitations: synthetic data, simplified dependency modeling, no production deployment.

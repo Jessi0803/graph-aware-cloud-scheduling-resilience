@@ -1,0 +1,1 @@
+The prototype extracts dependency risk features, predicts service performance, and applies resilience-aware scheduling decisions.

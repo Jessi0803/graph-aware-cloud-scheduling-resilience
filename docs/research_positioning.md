@@ -1,0 +1,1 @@
+This project connects cloud computing, AI optimization, and resilient distributed infrastructure.
